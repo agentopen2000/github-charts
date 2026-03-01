@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: 59 130 246;
+    --radius: 0.5rem;
+  }
+  
+  .dark {
+    --color-primary: 96 165 250;
+  }
+}
+
+/* Fix for macOS scrolling - disable smooth scroll behavior */
+html,
+body {
+  scroll-behavior: auto !important;
+  overscroll-behavior: none;
+}
